@@ -1,0 +1,115 @@
+{
+  "basics": {
+    "name": "Ali Yaşar Erdoğan",
+    "label": "Electrical and Electronics Engineer",
+    "url": "https://aliyasarerdogan.com",
+    "summary": "Electrical and Electronics Engineer with experience in industrial maintenance, aviation security systems, R&D, and site engineering. Skilled in embedded systems, microcontrollers, circuit design, and technical troubleshooting, with a track record of supporting production equipment, X-ray systems, and firmware-driven projects. [cite: 1, 2]",
+    "location": {
+      "city": "Ankara",
+      "countryCode": "TR"
+    },
+    "profiles": [
+      {
+        "network": "LinkedIn",
+        "url": "https://www.linkedin.com/in/ali-ya%C5%9Far-erdo%C4%9Fan-0957ba228/"
+      }
+    ]
+  },
+  "work": [
+    {
+      "name": "Pi Makina",
+      "position": "Unit Manager (Facility - Workbench)",
+      "location": "Ankara",
+      "startDate": "2024-03-01",
+      "highlights": [
+        "Manage the maintenance team and oversee fault correction and preventive maintenance for UPS systems, transformers, compressors, CNC machines, and related facility equipment. [cite: 4]"
+      ]
+    },
+    {
+      "name": "DHL Express",
+      "position": "Aviation Security Coordinator",
+      "location": "İstanbul",
+      "startDate": "2021-12-01",
+      "endDate": "2024-03-01",
+      "highlights": [
+        "Managed RA3 and local security protocols. [cite: 5]",
+        "Supervised and evaluated X-ray operator performance. [cite: 5]",
+        "Oversaw the condition and maintenance of X-ray devices. [cite: 5]"
+      ]
+    },
+    {
+      "name": "Omesis Medikal Sistemleri",
+      "position": "R&D Engineer",
+      "location": "Ankara",
+      "startDate": "2021-06-01",
+      "endDate": "2021-12-01",
+      "highlights": [
+        "Contributed to the production, development, and technical support of medical YAG laser devices. [cite: 6]",
+        "Provided international technical support and supported exploration of new initiatives. [cite: 6]"
+      ]
+    },
+    {
+      "name": "AREMPA Uluslararası İnş. Elek. San Tic.",
+      "position": "Site Engineer",
+      "location": "Ankara",
+      "startDate": "2018-05-01",
+      "endDate": "2021-06-01",
+      "highlights": [
+        "Supported installation, onsite troubleshooting, and technical service for Rapiscan Systems WTMD and X-ray devices. [cite: 8]",
+        "Delivered cargo inspection X-ray projects at five border locations. [cite: 9]",
+        "Resolved faults for standalone BPI X-ray devices. [cite: 9]"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "Attitude Determination and Control System (ADCS)",
+      "description": "TÜBİTAK Funded Project",
+      "startDate": "2024-10-01",
+      "endDate": "2026-02-01",
+      "highlights": [
+        "Led end-to-end electronics: custom PCB schematic and layout, embedded firmware development. [cite: 11]",
+        "Developed Web UI for monitoring and control. [cite: 11]",
+        "Designed power/charging systems and full system integration. [cite: 11]"
+      ]
+    },
+    {
+      "name": "Space-Qualified Reaction Wheel",
+      "description": "TÜBİTAK Funded Project (R&D Phase)",
+      "startDate": "2026-02-01",
+      "highlights": [
+        "Designing a radiation- and thermal-tolerant 3-phase BLDC motor driver. [cite: 12]",
+        "Developing Field-Oriented Control (FOC) firmware. [cite: 13]",
+        "Managing EMI/EMC, thermal strategies, and PCB harness design with derating. [cite: 13]"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "Atilim University",
+      "area": "Electrical and Electronics Engineering",
+      "studyType": "Bachelor",
+      "startDate": "2012-09-01",
+      "endDate": "2020-06-01",
+      "score": "Full scholarship. [cite: 10]"
+    }
+  ],
+  "skills": [
+    {
+      "name": "Programming Languages",
+      "keywords": ["Python", "C", "C++", "Assembly", "MATLAB"]
+    },
+    {
+      "name": "Hardware & Electronics",
+      "keywords": ["Digital Circuit Design", "Analog Circuit Design", "PCB Design", "Embedded Systems"]
+    },
+    {
+      "name": "Microprocessors",
+      "keywords": ["STM32", "ESP32", "PIC", "ATMEGA"]
+    },
+    {
+      "name": "Industrial",
+      "keywords": ["Industrial Automation", "Technical Troubleshooting", "Maintenance Management"]
+    }
+  ]
+}

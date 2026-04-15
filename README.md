@@ -1,27 +1,27 @@
 # CV Builder
 
-ReportLab ile üretilen modern, 2 sütunlu PDF CV oluşturucu.
+A modern, two-column PDF CV generator built with ReportLab.
 
-## Özellikler
+## Features
 
-- **3 dil**: `en` (İngilizce) · `tr` (Türkçe) · `demo` (anonim / John Doe)
-- **5 renk teması**: `navy_cyan` · `midnight_green` · `obsidian_gold` · `deep_purple` · `carbon_red`
-- **3 foto stili**: `circle` · `hexagon` (PCB trace'li) · `ic_package` (QFN chip)
-- Opsiyonel diagonal sidebar ve QR kod desteği
+- **3 languages**: `en` (English) · `tr` (Turkish) · `demo` (anonymous / John Doe)
+- **5 color themes**: `navy_cyan` · `midnight_green` · `obsidian_gold` · `deep_purple` · `carbon_red`
+- **3 photo styles**: `circle` · `hexagon` (with PCB traces) · `ic_package` (QFN chip frame)
+- Optional diagonal sidebar and QR code support
 
-## Kullanım
+## Usage
 
 ```bash
 pip install reportlab
 python cv.py
 ```
 
-Tüm ayarlar `config.py` dosyasından yapılır:
+All settings are configured in `config.py`:
 
 ```python
 CONFIG = {
     'language'         : 'demo',      # 'en' | 'tr' | 'demo'
-    'theme'            : 'navy_cyan', # 5 tema seçeneği
+    'theme'            : 'navy_cyan', # 5 theme options
     'photo_style'      : 'circle',    # 'circle' | 'hexagon' | 'ic_package'
     'pcb_traces'       : False,
     'diagonal_sidebar' : False,
@@ -29,5 +29,5 @@ CONFIG = {
 }
 ```
 
-İçerik `content.py` dosyasından düzenlenir.  
-Kişisel foto ve QR kod dosyaları repoya dahil değildir (`.gitignore`).
+Content is managed in `content.py`.  
+Personal photo and QR code files are excluded from the repo (`.gitignore`).
