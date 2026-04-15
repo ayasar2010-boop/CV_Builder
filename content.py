@@ -150,9 +150,9 @@ CONTENT = {
             'skills'     : 'TEKNİK BECERİLER',
             'languages'  : 'DİLLER',
             'portfolio'  : 'PORTFOLYO',
-            'summary'    : 'PROFESYONEL ÖZET',
+            'summary'    : 'ÖZET',
             'experience' : 'İŞ DENEYİMİ',
-            'projects'   : 'TEMEL AR-GE PROJELERİ',
+            'projects'   : 'AR-GE PROJELERİ',
             'education'  : 'EĞİTİM',
         },
 
@@ -173,17 +173,17 @@ CONTENT = {
 
         'lang_items': [
             'Türkçe — Anadil',
-            'İngilizce — İş Düzeyi',
+            'İngilizce — İleri',
             '(YDS: 80)',
         ],
 
         'summary': (
-            'Endüstriyel bakım, havacılık güvenlik sistemleri, Ar-Ge ve saha mühendisliği '
-            'alanlarında deneyimli Elektrik-Elektronik Mühendisi. Gömülü yazılım (STM32, ESP32), '
-            'PCB tasarımı (KiCad), güç elektroniği ve kontrol teorisi konularında uzmanlaşmıştır. '
-            'TÜBİTAK destekli uzay teknolojisi projelerine (ADCS, Reaksiyon Çarkı) aktif katkı '
-            'sağlamaktadır. X-ışını muayene sistemleri, medikal lazer cihazları ve uydu yönelim '
-            'kontrol donanımı alanlarında kanıtlanmış teknik çözüm üretme yetkinliğine sahiptir.'
+            'Elektrik-Elektronik Mühendisiyim; kariyerim boyunca endüstriyel bakım, havacılık '
+            'güvenliği, Ar-Ge ve saha projeleri gibi farklı disiplinlerde çalıştım. '
+            'Gömülü yazılım (STM32, ESP32), PCB tasarımı (KiCad) ve güç elektroniği '
+            'benim için hem meslek hem tutku. TÜBİTAK destekli ADCS ve Reaksiyon Tekeri '
+            'projelerinde aktif rol alırken freelance ve kişisel Ar-Ge projeleriyle de '
+            'teknik sınırlarımı genişletmeye devam ediyorum.'
         ),
 
         'jobs': [
@@ -230,7 +230,7 @@ CONTENT = {
                 ],
             },
             {
-                'name': 'TÜBİTAK — Uzay Nitelikli Reaksiyon Çarkı (Ar-Ge)',
+                'name': 'TÜBİTAK — Uzay Nitelikli Reaksiyon Tekeri (Ar-Ge)',
                 'date': '02/2026 – Günümüz  |  Spacrol',
                 'pts' : [
                     'Radyasyon &amp; ısıya dayanıklı 3 fazlı BLDC motor sürücüsü; FOC yazılım geliştirme.',
@@ -246,7 +246,7 @@ CONTENT = {
             },
             {
                 'name': 'Çok Bantlı RF Alıcı-Verici — "Pentrix"',
-                'date': 'Serbest Çalışma  |  SxS Teknoloji',
+                'date': 'Freelance  |  SxS Teknoloji',
                 'pts' : [
                     'ESP32-S3 + CC1101 el cihazı; GPS &amp; güç yönetimi entegreli özel çok katmanlı PCB.',
                 ],
@@ -267,121 +267,119 @@ CONTENT = {
         'qr_label'   : 'johndoe.dev',
 
         'name_sidebar'  : 'John<br/>Doe',
-        'title_sidebar' : 'Electrical &amp; Electronics<br/>Engineer',
+        'title_sidebar' : 'Customer Service<br/>Specialist',
         'name_main'     : 'John Doe',
-        'title_main'    : 'Embedded Systems &amp; R&amp;D Engineer',
+        'title_main'    : 'Customer Experience &amp; Support Specialist',
 
         'labels': {
             'contact'    : 'CONTACT',
-            'skills'     : 'TECHNICAL SKILLS',
+            'skills'     : 'SKILLS',
             'languages'  : 'LANGUAGES',
             'portfolio'  : 'PORTFOLIO',
             'summary'    : 'PROFESSIONAL SUMMARY',
             'experience' : 'WORK EXPERIENCE',
-            'projects'   : 'KEY R&amp;D PROJECTS',
+            'projects'   : 'ACHIEVEMENTS',
             'education'  : 'EDUCATION',
         },
 
         'contact': [
             'john.doe@example.com',
             '+1 555 000 0000',
-            'San Francisco, CA',
+            'Chicago, IL',
             'johndoe.dev',
             'linkedin.com/in/johndoe',
         ],
 
         'skills': [
-            ('Embedded',   'STM32 · ESP32 · PIC · ATmega'),
-            ('Languages',  'C · C++ · Python · MATLAB · Asm'),
-            ('Hardware',   'KiCad · LTspice · PCB Layout'),
-            ('Protocols',  'UART · SPI · I2C · CAN-Bus'),
-            ('Industrial', 'CNC · UPS · PLCs'),
-            ('Control',    'PID · FOC · BLDC · EMC/EMI'),
+            ('CRM Tools',    'Salesforce · Zendesk · HubSpot'),
+            ('Communication','Active Listening · Conflict Resolution'),
+            ('Support',      'Ticketing · SLA Management · Escalation'),
+            ('Languages',    'English · Spanish'),
+            ('Reporting',    'Excel · Google Sheets · Power BI'),
+            ('Soft Skills',  'Empathy · Patience · Team Collaboration'),
         ],
 
         'lang_items': [
             'English — Native',
-            'Spanish — Intermediate',
+            'Spanish — Professional',
         ],
 
         'summary': (
-            'Electrical &amp; Electronics Engineer with extensive experience in embedded systems, '
-            'hardware design, and R&amp;D. Specializes in firmware development (STM32, ESP32), '
-            'PCB design (KiCad), power electronics, and control theory. Proven track record of '
-            'delivering reliable technical solutions across industrial automation, medical devices, '
-            'and security systems.'
+            'Customer service professional with over six years of experience in B2B and B2C '
+            'support environments. Known for turning difficult interactions into positive outcomes '
+            'through clear communication and genuine empathy. Comfortable handling high-volume '
+            'queues, training new team members, and collaborating with product teams to close '
+            'the feedback loop between customers and the business.'
         ),
 
         'jobs': [
             {
-                'role': 'Senior Hardware Engineer',
-                'co'  : 'Acme Electronics  |  03/2024 – Present  |  San Francisco, CA',
+                'role': 'Senior Customer Success Manager',
+                'co'  : 'Brightwave SaaS  |  03/2024 – Present  |  Chicago, IL',
                 'pts' : [
-                    'Lead hardware design and validation for next-generation IoT sensor platforms.',
-                    'Root-cause analysis and fault isolation on embedded control systems.',
+                    'Own post-sale relationships for 80+ enterprise accounts; maintain 97% retention rate.',
+                    'Run quarterly business reviews and coordinate onboarding for new clients.',
                 ],
             },
             {
-                'role': 'Embedded Systems Engineer',
-                'co'  : 'TechCore Systems  |  12/2021 – 03/2024  |  Austin, TX',
+                'role': 'Customer Support Team Lead',
+                'co'  : 'Shopline Commerce  |  06/2021 – 03/2024  |  Remote',
                 'pts' : [
-                    'Developed real-time firmware for industrial motor controllers (STM32, FOC).',
-                    'Maintained EMC/EMI compliance across product lines.',
+                    'Led a team of 12 agents; reduced average handle time by 22% through process redesign.',
+                    'Implemented Zendesk macros and tagging system that cut duplicate tickets by 35%.',
                 ],
             },
             {
-                'role': 'R&amp;D Engineer',
-                'co'  : 'Nexus Robotics  |  06/2021 – 12/2021  |  Boston, MA',
+                'role': 'Customer Support Specialist',
+                'co'  : 'Orion Telecom  |  09/2019 – 06/2021  |  Austin, TX',
                 'pts' : [
-                    'Prototyped and tested actuator driver boards for collaborative robot arms.',
+                    'Handled 80+ inbound contacts daily via phone, chat, and email.',
+                    'Consistently ranked in top 10% for CSAT scores across the department.',
                 ],
             },
             {
-                'role': 'Field Engineer',
-                'co'  : 'Vertex Engineering  |  05/2018 – 06/2021  |  Chicago, IL',
+                'role': 'Front Desk Associate',
+                'co'  : 'Grand View Hotel  |  05/2017 – 09/2019  |  Chicago, IL',
                 'pts' : [
-                    'Installation and board-level troubleshooting for industrial X-ray inspection systems.',
-                    'Delivered turnkey projects at five client sites across the Midwest.',
+                    'Managed check-in/check-out for 200-room property; resolved guest complaints on the spot.',
                 ],
             },
         ],
 
         'projects': [
             {
-                'name': 'Satellite Attitude Control System (ADCS)',
-                'date': '10/2024 – 02/2026  |  Research Lab',
+                'name': 'Self-Service Knowledge Base Overhaul',
+                'date': '2023  |  Shopline Commerce',
                 'pts' : [
-                    'End-to-end PCB design and embedded firmware development on STM32.',
-                    'Web UI for real-time telemetry; power and battery-charging system design.',
+                    'Rewrote 120+ help articles; deflected 18% of inbound tickets within 90 days of launch.',
                 ],
             },
             {
-                'name': 'Space-Qualified BLDC Motor Controller',
-                'date': '02/2026 – Present  |  Research Lab',
+                'name': 'New Agent Onboarding Program',
+                'date': '2022  |  Shopline Commerce',
                 'pts' : [
-                    'Radiation-tolerant 3-phase BLDC driver with Field-Oriented Control firmware.',
-                    'EMI/EMC management and thermal derating for space environment.',
+                    'Built a 4-week structured onboarding curriculum; reduced ramp time from 8 to 5 weeks.',
                 ],
             },
             {
-                'name': 'VLF Metal Detector (Personal R&amp;D)',
-                'date': '06/2025 – Present',
+                'name': 'Customer Feedback Loop Initiative',
+                'date': '2024  |  Brightwave SaaS',
                 'pts' : [
-                    'Custom VLF detector: H-Bridge TX coil driver + Sallen-Key active filter chain.',
+                    'Channelled recurring customer pain points to product team; 3 features shipped in 6 months.',
                 ],
             },
             {
-                'name': 'Multi-Band RF Transceiver',
-                'date': 'Freelance Project',
+                'name': 'CSAT Recovery Playbook',
+                'date': 'Side Project',
                 'pts' : [
-                    'ESP32-S3 + CC1101 handheld device; custom multi-layer PCB with GPS &amp; power management.',
+                    'Documented a repeatable process for recovering detractor accounts; adopted by two other teams.',
                 ],
             },
         ],
 
         'education': {
-            'degree'     : 'B.Sc. Electrical &amp; Electronics Engineering',
-            'institution': 'State Technical University  |  2012 – 2020  |  Full Scholarship',
+            'degree'     : 'B.A. Business Administration — Marketing',
+            'institution': 'Midwest State University  |  2013 – 2017',
         },
     },
 }
