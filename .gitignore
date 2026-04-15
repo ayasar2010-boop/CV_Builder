@@ -1,0 +1,14 @@
+# Kişisel dosyalar — repoya yüklenmesin
+Ben_Foto.jpg
+qrcode_aliyasarerdogan.com.png
+
+# Üretilen PDF'ler
+*.pdf
+
+# Python env
+.venv/
+__pycache__/
+*.pyc
+
+# Sinem klasörü
+Sİnem/
